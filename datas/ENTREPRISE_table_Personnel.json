@@ -1,0 +1,119 @@
+{
+    "type": "table",
+    "name": "Personnel",
+    "database": "ENTREPRISE",
+    "data": 
+[
+{
+    "matricule": "AAA001",
+    "nom": "TSHIKAKU",
+    "prenom": "Jean",
+    "genre": "M",
+    "adresse": "Q. Golf-Lido\/Lubumbashi\/Haut-Katanga\/RDC",
+    "fonction": "Actionnaire & PDG",
+    "duree_contrat": "CDI",
+    "num_tel": "+243856105030",
+    "date_naiss": "2005-10-16"
+},
+{
+    "matricule": "AAA002",
+    "nom": "YUMBA",
+    "prenom": "Jenny",
+    "genre": "F",
+    "adresse": "Q. Kipushi\/Kipushi\/Haut-Katanga\/RDC",
+    "fonction": "Actionnaire & PADG",
+    "duree_contrat": "CDI",
+    "num_tel": "+243999543276",
+    "date_naiss": "2006-12-12"
+},
+{
+    "matricule": "AAA003",
+    "nom": "NSENGA",
+    "prenom": "Paul",
+    "genre": "M",
+    "adresse": "Q. Plateau Karavia\/Lubumbashi\/Haut-Katanga\/RDC",
+    "fonction": "Secrétaire Général",
+    "duree_contrat": "CDI",
+    "num_tel": "+243858993891",
+    "date_naiss": "2005-06-26"
+},
+{
+    "matricule": "AAA004",
+    "nom": "TSHIBWILA",
+    "prenom": "Simplice",
+    "genre": "M",
+    "adresse": "Q. Kigoma\/Lubumbashi\/Haut-Katanga\/RDC",
+    "fonction": "Directeur Informatique",
+    "duree_contrat": "CDI",
+    "num_tel": "+243979167174",
+    "date_naiss": "2006-12-25"
+},
+{
+    "matricule": "AAA005",
+    "nom": "KALOND",
+    "prenom": "Mariette",
+    "genre": "F",
+    "adresse": "Q. Golf-Faustin\/Lubumbashi\/Haut-Katanga\/RDC",
+    "fonction": "Comptable",
+    "duree_contrat": "CDI",
+    "num_tel": "+243856960447",
+    "date_naiss": "2004-06-21"
+},
+{
+    "matricule": "AAA006",
+    "nom": "TSHIMANGA",
+    "prenom": "Jedidia",
+    "genre": "M",
+    "adresse": "Q. Golf-Kabulameshi\/Lubumbashi\/Haut-Katanga\/RDC",
+    "fonction": "Statisticien",
+    "duree_contrat": "CDI",
+    "num_tel": "+243993382287",
+    "date_naiss": "2004-06-09"
+},
+{
+    "matricule": "AAA007",
+    "nom": "YONGA",
+    "prenom": "Sandra",
+    "genre": "F",
+    "adresse": "Q. Kamalondo\/Lubumbashi\/Haut-Katanga\/RDC",
+    "fonction": "Directrice Commerciale",
+    "duree_contrat": "CDI",
+    "num_tel": "+243985440588",
+    "date_naiss": "2004-09-29"
+},
+{
+    "matricule": "AAA008",
+    "nom": "MAKONGA",
+    "prenom": "Marry",
+    "genre": "F",
+    "adresse": "C. Katuba\/Lubumbashi\/Haut-Katanga\/RDC",
+    "fonction": "Directrice des Affaires",
+    "duree_contrat": "CDI",
+    "num_tel": "+243977888786",
+    "date_naiss": "2005-06-23"
+},
+{
+    "matricule": "AAA009",
+    "nom": "TSHIBAMBA",
+    "prenom": "Augustin",
+    "genre": "M",
+    "adresse": "C. Kenya\/Lubumbashi\/Haut-Katanga\/RDC",
+    "fonction": "Directrice des Ressources Humaines",
+    "duree_contrat": "CDI",
+    "num_tel": "+243997348370",
+    "date_naiss": "2002-08-19"
+},
+{
+    "matricule": "AAA010",
+    "nom": "KASONGO",
+    "prenom": "Edwige",
+    "genre": "F",
+    "adresse": "Q. Golf-Lido\/Lubumbashi\/Haut-Katanga\/RDC",
+    "fonction": "Trésorière",
+    "duree_contrat": "CDI",
+    "num_tel": "+243992867984",
+    "date_naiss": "2007-01-21"
+}
+]
+
+}

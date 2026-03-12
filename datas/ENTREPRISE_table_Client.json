@@ -1,0 +1,51 @@
+{
+    "type": "table",
+    "name": "Client",
+    "database": "ENTREPRISE",
+    "data": 
+[
+{
+    "idclient": "CAA01",
+    "num_tel": "+243989798795",
+    "noms": "KANJINGA Jovia",
+    "genre": "F",
+    "date_naiss": "2008"
+},
+{
+    "idclient": "CAA02",
+    "num_tel": "+243999868592",
+    "noms": "KANGULU Chadrack",
+    "genre": "M",
+    "date_naiss": "2000"
+},
+{
+    "idclient": "CAA03",
+    "num_tel": "+243979897694",
+    "noms": "SOMBA Ben",
+    "genre": "F",
+    "date_naiss": "2008"
+},
+{
+    "idclient": "CAA04",
+    "num_tel": "+243979398895",
+    "noms": "KATELA Genève",
+    "genre": "F",
+    "date_naiss": "2006"
+},
+{
+    "idclient": "CAA05",
+    "num_tel": "+243989982948",
+    "noms": "NGOSA Solange",
+    "genre": "F",
+    "date_naiss": "2010"
+},
+{
+    "idclient": "CAA06",
+    "num_tel": "+243983195065",
+    "noms": "BAMBILE Merveille",
+    "genre": "M",
+    "date_naiss": "2002"
+}
+]
+
+}

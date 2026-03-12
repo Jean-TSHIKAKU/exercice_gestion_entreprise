@@ -1,0 +1,47 @@
+    QUELQUES COMMANDES SQL
+------------------------------
+
+* CREATE <type_objet> <nom_objet>; : C'est commande nous permet de créer un objet (une bd ou une table)
+* INSERTE INTO <nom_table> VALUES (); : Nous permet d'inserer des valeurs dans une table.
+* ALTER TABLE <nom_table> ... : Permet de modifier la structure (ses colonnes) d'une table.
+* UPDATE <nom_table> SET <nom_colonne> = <valeur> : Ça nous permet de modifier une ou plusieurs valeurs dans une table (d'une colonne précisément).
+* DELETE <nom_table> : Permet de reinitialiser une table.
+* DELETE <nom_table> WHERE <condition>: Permet de supprimer une ligne entière dans une table.
+* SELECT <nom_colonne> (ou * pour dire TOUTES LES COLONNES) FROM <nom_table> : Permet d'afficher les valeurs
+* WHERE <condition> : Cette clause nous permet de passer une condition de validation d'une valeur (semblable à if de Python).
+* LIMIT <nombre_limite> : Permet de limiter le nombre des valeurs de retour pour une requête.
+* OFFSET <valeur_de_depart> : Utilisé très souvent avec LIMIT, il permet de définir la ligne de départ en passant une condition.
+* LIKE '<valeur_à_vérifier>' : Il permet de rechercher le joker dans une ligne d'une table.
+    ** joker : Ce sont des slices qui déterminent la position de la valeur recherchée.
+        # Le signe % : représente 0, 1 ou plusieurs caractères.
+        # Le signe _ représente 1 caractère exactement.
+            *# Exemples de manipulation :
+                - LIKE 'p%' : Cherche les valeurs qui commennce par la lettre p.
+                - LIKE '%e' : Chercher les valeurs qui se terminent par la lettre e.
+                - LIKE '%e%' : Cherche les valeurs qui possèdent (contiennent) la lettre e.
+                - LIKE 'p%e' : Cherche les valeurs qui commennce par p et se terminent par e.
+                - LIKE 'p____e' : Cherche les valeurs d'exactement 6 caractères commencant par p et se terminant par e.
+                - LIKE 'p_%' : Cherche les valeurs de 2 ou plusieurs caractères qui commenncent par p. 
+
+    FONCTIONS EN SQL
+-----------------------
+
+===> FONCTIONS D'AGREGATION
+* MIN(<nom_colonne>) FROM <nom_table> : Retourne la valeur minimale d'une table. C'est le contraire pour la fonction MAX()
+* COUNT(<nom_colonne>) FROM <nom_table> : Retourne le nombre des valeurs d'une colonne. Souvent avec WHERE qui recupérer juste celles qui valident la condition.
+* AVG(<nom_colonne>) FROM <nom_table> : Retourne la moyenne des valeurs numériques d'une colonne.
+* SUM(<nom_colonne>) FROM <nom_table> : Retourne la somme des valeurs numériques d'une colonne.
+
+===> FONCTIONS SCALAIRES
+* LCASE(<valeur>) et UCASE(<nom_colonne>) FROM <nom_table> : Serve respectivement à convertir une chaine de caractères en miniscule ou en majuscule.
+* LENGTH(<valeur>) FROM <nom_table> : Retourne la valeur en bytes (1 octet = 8 bits) d'une chaine de caractères
+* ROUND(<valeur>, <nombre_limite_décimal>) FROM <nom_table> : Retourne une valeur arrondie de notre entrée.
+* NOW() : Retourne la date courante.
+
+echo "# exercice_gestion_entreprise" >> README.md 
+git init 
+git add README.md 
+git commit -m "premier commit" 
+git branch -M main 
+git remote add origin https://github.com/Jean-TSHIKAKU/exercice_gestion_entreprise.git
+git push -u origin main

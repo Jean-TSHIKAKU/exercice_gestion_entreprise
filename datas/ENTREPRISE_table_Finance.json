@@ -1,0 +1,14 @@
+{
+    "type": "table",
+    "name": "Finance",
+    "database": "ENTREPRISE",
+    "data": 
+[
+{
+    "modePaie": null,
+    "solde_caisse": "2500000",
+    "solde_banque": "3465000"
+}
+]
+
+}

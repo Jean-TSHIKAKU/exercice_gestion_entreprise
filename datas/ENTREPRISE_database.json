@@ -1,0 +1,12 @@
+[
+{
+    "type": "header",
+    "version": "5.2.1",
+    "comment": "Export to JSON plugin for PHPMyAdmin"
+},
+{
+    "type": "database",
+    "name": "ENTREPRISE",
+    "mdp": "jtt@jtt@123400plugg"
+}
+]

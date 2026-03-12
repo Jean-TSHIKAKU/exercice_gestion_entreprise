@@ -1,0 +1,51 @@
+{
+    "type": "table",
+    "name": "Fournisseur",
+    "database": "ENTREPRISE",
+    "data": 
+[
+{
+    "idfourn": "FAA01",
+    "num_tel": "+243979098895",
+    "noms": "KALUMBA Jordan",
+    "genre": "M",
+    "annee_nais": "1974"
+},
+{
+    "idfourn": "FAA02",
+    "num_tel": "+243989068392",
+    "noms": "BUYAMBA Victoria",
+    "genre": "F",
+    "annee_nais": "1994"
+},
+{
+    "idfourn": "FAA03",
+    "num_tel": "+243989197894",
+    "noms": "KISILE Mira",
+    "genre": "F",
+    "annee_nais": "1981"
+},
+{
+    "idfourn": "FAA04",
+    "num_tel": "+243997398495",
+    "noms": "KONGOLO Jeanne",
+    "genre": "F",
+    "annee_nais": "1962"
+},
+{
+    "idfourn": "FAA05",
+    "num_tel": "+243999992848",
+    "noms": "KABANGA Paulin",
+    "genre": "M",
+    "annee_nais": "1984"
+},
+{
+    "idfourn": "FAA06",
+    "num_tel": "+243993295865",
+    "noms": "SAMPWE Glody",
+    "genre": "M",
+    "annee_nais": "1998"
+}
+]
+
+}

@@ -1,0 +1,18 @@
+{
+    "type": "table",
+    "name": "Info_entreprise",
+    "database": "ENTREPRISE",
+    "data": 
+[
+{
+    "identr": "EAA01",
+    "denomination": "JTT Market",
+    "siege_social": "Lubumbashi",
+    "adresse": "N°22\/Av. Palmier\/Q. Bel-Air\/C. KIGOMA\/Lubumbashi\/Haut-Katanga\/RDC",
+    "date_creation": "2025-12-01",
+    "num_tel": "+243822772749",
+    "e-mail": "jtshikaku@gmail.com"
+}
+]
+
+}
