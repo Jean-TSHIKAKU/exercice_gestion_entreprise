@@ -1,0 +1,144 @@
+En ce qui concerne la gestion des trois partenaires commerciaux, voici les éléments qui concerne chacun d'eux :
+    
+    1. Client
+    Le client est le consommateur final, il n'a que trois opérations à éffectuer :
+        * Achat : Auprès de l'entreprise (boutique ou supermarché), qui est son fournisseur. Cette opération a pour conséquence l'augmentation du stock et la diminution des ressources financières.
+        * Consommation : Des produits achetés. Cette opération a pour conséquence la diminution du stock.
+        * Consultation : Du stock et des finances. Cette opération n'a pas d'influence sur quoi que ce soit.
+        * Enregistrement : Cette opération permet d'ajouter les clients et leurs statuts.
+    
+    Ainsi, voici la forme de leurs données :
+        * Le chemin du fichier (base des données) pour les clients par rapport à celui du code est datas/client.json
+        * Et il est construit sous ce squelette :
+            clent = {
+                "info_personnel" : {
+                    "matricule": matricule, # un entier qui génère automatiquement par rapport au nombre de clients présents dans la base des données.
+                    "nom": nom,
+                    "prenom": prenom,
+                    "genre": genre, # M ou F
+                    "date_naissance": date_naissance,
+                    "num_tel": num_tel
+                },
+                "situation_financiere": {
+                    "cdf": solde_cdf,
+                    "usd": solde_usd
+                },
+                "stock": [
+                    {
+                        "nom_marchandise": designation,
+                        "prix_achat": prix_unitaire,
+                        "quantite": quantite,
+                        "dernier_appro": date_appro,
+                        "fournisseur": id_vendeur
+                    }
+                ]
+            }
+    
+    2. Entreprise
+    Le chemin d'accès aux données des entreprises par rapport du fichier du code est : datas/entreprise.json
+    En ce qui concerne l'entreprise, elle est consommatrice intermédiaire, voici les opérations qu'elle effectue :
+        * Achat : Auprès de son fournisseur, et cette opération entraine la diminution des ressources financières et l'augmentation de son stock.
+        * Vente : Auprès des consommateurs finaux, cette opération entraine la diminution de son stock et l'augmentation des ressources financières.
+        * Consultation : Du stock présent, des ressources financières, des archives et des infos relatives à ces personnels.
+        * Recrutement/Renvoie : Ici on voit les opérations liées à ses personnels, ça entraine l'ajout du nombre de ses employés ou la diminution.
+    
+    Ainsi, voici la forme de son squelette :
+        entreprise = {
+            "info_personnel" : {
+                "num_identification": num_id, # un entier qui génère automatiquement par rapport au nombre d'entreprises présentes dans la base des données.
+                "designation": nom_entreprise,
+                "siege_social": siege_social,
+                "nature": nature, # Soit Boutique, Supermarché, ONG 
+                "date_creation": date_creation,
+                "addresse": addresse,
+                "contact": [
+                    "num_tel": [
+                        "+....",
+                        "+...."
+                    ],
+                    "emails": [
+                        "...@...",
+                        "...@..."
+                    ],
+                    "sites": [
+                        "http://...",
+                        "https://..."
+                    ]
+                ]
+            },
+            "situation_financiere": {
+                "caisse": {
+                    "cdf": solde_cdf,
+                    "usd": solde_usd
+                },
+                "banque": {
+                    "cdf": solde_cdf,
+                    "usd": solde_usd
+                }
+            },
+            "personnels": [
+                {
+                    "matricule": matricule, # un entier qui génère automatiquement par rapport au nombre de personnels présents dans la base des données.
+                    "nom": nom,
+                    "prenom": prenom,
+                    "genre": genre, # M ou F
+                    "date_naissance": date_naissance,
+                    "num_tel": num_tel,
+                    "fonction": fonction,
+                    "duree_travail": duree_travail # CDD ou CDI
+                }
+            ]
+            "stock": [
+                {
+                    "nom_marchandise": designation,
+                    "prix_achat": prix_unitaire,
+                    "quantite": quantite,
+                    "dernier_appro": date_appro,
+                    "fournisseur": id_vendeur
+                }
+            ],
+            "relations": [
+                "creances": [
+                    {
+                        "motif": motif,
+                        "montant": montant,
+                        "identifiant": identifiant,
+                        "date_even": date_even
+                    }
+                ],
+                "dettes": [
+                    {
+                        "motif": motif,
+                        "montant": montant,
+                        "identifiant": identifiant,
+                        "date_even": date_even
+                    }
+                ]
+            ],
+            "factures": [
+                {
+                    "identifiant" identifiant,
+                    "date_operation": date_operation,
+                    "produits": [
+                        {
+                            "designation": designation,
+                            "prix_unitaire": prix_unitaire,
+                            "quantite": quantite,
+                            "prixHT_u": prixHT_u,
+                            "taxe": taxe, # La taxe est de 16% du prix de vente (prix_achat + benefice).
+                            "benefice_net": benefice_net, # Le bénéfice est égal à 20% du prix d'achat (le prix d'achat est la quantité * prix_unitaire)
+                            "prix_TTC_u": prix_TTC_u # Au cas où l'opération est la vente, le prix total sera : (quantite * prix_unitaire) + benefice + taxe.
+                        }
+                    ],
+                    "taxes": somme(taxe),
+                    "prixHT": somme(prixHT_u),
+                    "prixTTC": somme(prix_TTC_u),
+                    "benefice_g": somme(benefice_net),
+                    "operation": operation, # Achat ou Vente
+                    "statut": statut # Livrée ou Non livrée
+                }
+            ]
+        }
+    
+    3. Le Fournisseur
+    Il est le producteur. Le chemin vers ses données est : datas/fournisseur.json et son squelette est pareil de celui de l'entreprise.
